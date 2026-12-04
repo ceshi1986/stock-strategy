@@ -20,7 +20,7 @@
       }
     ],
     "funds": [],
-    "lastUpdate": "2026-12-03"
+    "lastUpdate": "2026-12-04"
   },
   "trades": [
     {
@@ -1518,6 +1518,16 @@
       "return": -25.73,
       "marketStatus": "neutral",
       "positionRatio": 86.19
+    },
+    {
+      "date": "2026-12-04",
+      "totalValue": 36316.0,
+      "cash": 5129.0,
+      "positionsValue": 31187.0,
+      "fundValue": 0.0,
+      "return": -27.37,
+      "marketStatus": "neutral",
+      "positionRatio": 85.88
     }
   ],
   "stats": {
